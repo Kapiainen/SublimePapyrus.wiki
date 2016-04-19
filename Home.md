@@ -28,4 +28,4 @@ The build system framework supports compilation of a single file, batch compilat
 
 [[gifs/syntaxcompletiontooltips.gif]]
 
-Above is an example of what the syntax highlighting, dynamic code completion, and tooltips look like in action.
+Above is an example of what the syntax highlighting, dynamic code completion, and tooltips look like in action. The *Moka Dark* theme is used in the GIF above.
