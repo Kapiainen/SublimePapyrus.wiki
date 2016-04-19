@@ -17,7 +17,7 @@ SublimePapyrus offers two options for getting code completion:
 - A command for generating static completions for known types (the names of scripts), functions, and events.
 - A system that uses the cached results of the linter to dynamically generate completions for known types, functions, events, variables, properties, parameters, etc. in a context-aware manner.
 
-#### Tooltips
+#### Tooltips (Currently only available in the *tooltip* branch.)
 Tooltips are used to show relevant information. Currently supported tooltips:
 - Functions/event parameters while editing a function/event call.
 
