@@ -26,6 +26,6 @@ The build system framework supports compilation of a single file, batch compilat
 
 ## Examples
 
-![Syntax highlighting, code completion, and tooltips](/gifs/syntaxcompletiontooltips.gif)
+[[gifs/syntaxcompletiontooltips.gif]]
 
 Above is an example of what the syntax highlighting, dynamic code completion, and tooltips look like in action.
